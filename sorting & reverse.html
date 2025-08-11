@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting and Reversing Arrays</title>
+    </head>
+
+    <body>
+        <h2>Sorting & Reversing Arrays in JS</h2>
+        <p>Click the button to test it out</p>
+        <button onclick="ascending()">Ascending</button>
+        <button onclick="descending()">Descending</button>
+        <button onclick="reversed()">Reverse</button>
+        <p id="result"></p>
+
+        <script>
+            numberArray = [5, 3, 8, 1, 2];
+            document.getElementById("result").innerHTML = numberArray;
+
+          function ascending() {
+              numberArray.sort(function(a, b) {
+                  return a - b});
+              document.getElementById("result").innerHTML = "Ascending: " + numberArray;
+          }
+
+          function descending() {
+              numberArray.sort(function(a, b)
+               {return b - a});
+              document.getElementById("result").innerHTML = "Descending: " + numberArray;
+          }
+
+          function reversed() {
+              numberArray.reverse();
+              document.getElementById("result").innerHTML = "Reversed: " + numberArray;
+          }
+
+        </script>
+    </body>

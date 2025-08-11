@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+    <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Class Documentation</title>
+    </head>
+
+    <body>
+        <h2>Mapping Arrays in JS</h2>
+        <p id="before"></p>
+        <p id="after"></p>
+        <p id="evalu"></p>
+
+         <script>
+            let num = [1, 2, 3, 4, 5];
+            document.getElementById("before").innerHTML = `<b>Before mapping:</b> ${num} `;
+
+            function mult(num) {
+                return num * 10
+            };
+
+        let newNum = num.map(mult);
+        document.getElementById("after").innerHTML += "<b>After mapping:</b> " + newNum;
+
+        let number = eval("2 + 2");
+         document.getElementById("evalu").innerHTML = `<b>Evaluated:</b> ${number}`;
+         
+         // Displaying the evaluated number
+        document.getElementById("evalu").innerHTML += "<b>Evaluated:</b> " + number;
+         </script>
+    </body>
