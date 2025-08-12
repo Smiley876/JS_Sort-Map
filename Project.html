@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Class Documentation</title>
+</head>
+<body>
+    <h1>Mapping Arrays in Javascript</h1>
+    <h2>Ascending and Decending for mapped numbers</h2>
+    <p>Click the buttons for the different orders </p>
+    <button onclick="ascending()">Ascending Order</button>
+    <button onclick="descending()">Descending Order</button>
+    <p id="results"></p>
+
+    <script>
+        //create array of numbers
+        let num = [5,20,19,3,5,14,65]
+
+        //create a multipying function
+        function mult(num) {
+            return num * 25;
+        }
+
+        //create a new array 
+        let newNum = num.map(mult);
+        document.getElementById("results").innerHTML = `<b>Mapped Values are:</b> ${newNum}`;
+
+        //create a function to sort in ascending order
+        function ascending() {
+            newNum.sort((a, b)=> a - b);
+            document.getElementById("results").innerHTML = `<b>Ascending Order or mapped arrays:</b> ${newNum.join(", ")}`;
+        }
+
+        //create a function to sort in descending order
+        function descending() {
+            newNum.sort((a,b)=> b - a);
+            document.getElementById("results").innerHTML = `<b>Descending Order of mapped arrays:</b> ${newNum.join(", ")}`;
+        }
+    </script>
+</body>
